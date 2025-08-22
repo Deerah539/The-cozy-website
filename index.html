@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cozy Kitchen</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header id="home">
+    <nav class="navbar">
+      <div class="logo">
+
+        <img src="C:\Users\Lfnre\Downloads\files\cozy.html\img\logo.png" alt="Logo" />
+        <span>The Cozy Site</span>
+      </div>
+      <ul class="nav_links" id="nav_links">
+        <div class="item">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="menu.html">Menu</a></li>
+<li><a href="reservations.html">Reservations</a></li>
+
+        </div>
+        <div>
+          <button class="btn" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'});">
+            Explore
+          </button>
+        </div>
+      </ul>
+      <div class="nav_menu" id="menu_btn">
+        <i class="ri-menu-line"></i>
+      </div>
+    </nav>
+
+    <section class="main">
+      <h2 class="heading_1">Welcome to The Cozy Kitchen</h2>
+      <h1 class="heading">Enjoy our <br />delicious meal</h1>
+      <div class="main_btn">
+        <button class="btn btn1" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'});">
+          Explore More
+        </button>
+      
+      </div>
+    </section>
+  </header>
+<section class="slider-section">
+  <div class="slider">
+    <div class="slides">
+      <img src="img/food1.jpeg" alt="Slide 1" class="slide" />
+      <img src="img/fine sit inside.jpeg" alt="Slide 2" class="slide" />
+      <img src="img/milkshake.jpeg" alt="Slide 3" class="slide" />
+      <img src="img/sandwich.jpeg" alt="Slide 4" class="slide" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .slider-section {
+    width: 100%;
+    overflow: hidden;
+    margin: 40px 0;
+    background-color: #f8f8f8; 
+  }
+
+  .slider {
+    width: 100%;
+    height: 350px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .slides {
+    display: flex;
+    width: 400%;
+    animation: slide 12s infinite;
+  }
+
+  .slide {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  @keyframes slide {
+    0%   { transform: translateX(0); }
+    25%  { transform: translateX(-100%); }
+    50%  { transform: translateX(-200%); }
+    75%  { transform: translateX(-300%); }
+    100% { transform: translateX(0); }
+  }
+</style>
+
+  <section class="section" id="services">
+    <h2 class="section_title">Our Services</h2>
+    <div class="services_container">
+      <div class="service_card">
+        <img src="img/dinein.jpeg" alt="Dine In" />
+        <h3>Dine In</h3>
+        <p>Enjoy our cozy indoor experience with freshly cooked meals.</p>
+      </div>
+      <div class="service_card">
+        <img src="img/takeaway.jpeg" alt="Takeaway" />
+        <h3>Takeaway</h3>
+        <p>Pick up your favorite dishes and enjoy them on the go.</p>
+      </div>
+      <div class="service_card">
+        <img src="img/delivery.jpeg" alt="Delivery" />
+        <h3>Delivery</h3>
+        <p>Get your food delivered hot and fast at your doorstep.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h2 class="section_title">About Us</h2>
+    <div class="about_section">
+      <div class="about_content">
+        <img src="img/chef.jpeg" alt="Chef" />
+        <p>
+          Meet our chef. We are passionate about food and quality service. At The Cozy Kitchen, we serve a fusion
+          of taste and tradition that makes you feel right at home.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <h2 class="section_title">Gallery</h2>
+    <div class="gallery_grid">
+      <img src="img/food1.jpeg" alt="Dish 1" />
+      <img src="img/fine sit inside.jpeg" alt="Dish 2" />
+      <img src="img/milkshake.jpeg" alt="Dish 3" />
+      <img src="img/sandwich.jpeg" alt="Dish 4" />
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2 class="section_title">Contact Us</h2>
+    <form class="contact_form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="social_icons">
+      <a href="#" aria-label="Facebook" target="_blank"><i class="ri-facebook-fill"></i></a>
+      <a href="#" aria-label="Twitter" target="_blank"><i class="ri-twitter-fill"></i></a>
+      <a href="#" aria-label="Instagram" target="_blank"><i class="ri-instagram-fill"></i></a>
+      <a href="#" aria-label="LinkedIn" target="_blank"><i class="ri-linkedin-fill"></i></a>
+    </div>
+    <p>&copy; 2025 The Cozy Kitchen. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
